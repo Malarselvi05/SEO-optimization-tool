@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.env
+your_site_metadata.txt
+competitor_metadata.txt
+seo_suggestions.txt
+seo_suggestions.pdf
+seo_suggestions.xlsx
+.qodo/
